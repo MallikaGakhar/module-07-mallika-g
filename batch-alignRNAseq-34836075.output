@@ -1,0 +1,10 @@
+Starting our analysis Fri Mar 24 01:35:27 EDT 2023
+Loading our BINF6308 Anaconda environment.
+Loading GSNAP and Samtools.
+Make directory for log files
+Build the reference genome Fri Mar 24 01:35:28 EDT 2023
+Trim all reads in data/rawreads/ Fri Mar 24 01:39:31 EDT 2023
+Align the reads to the reference with GSNAP Fri Mar 24 01:40:57 EDT 2023
+Sort the resulting SAM files Fri Mar 24 02:24:20 EDT 2023
+Index the resulting BAM files Fri Mar 24 02:25:06 EDT 2023
+Alignment complete Fri Mar 24 02:25:11 EDT 2023
