@@ -1,7 +1,7 @@
 > module-07-mallika-g
 
 ## Overview
-The repository contains scripts for module 7 wherein RNAdeq reads were aligned to a reference genome using various bioinformatics tools.
+The repository contains scripts for module 7 wherein RNAseq reads were aligned to a reference genome using various bioinformatics tools.
 
 ## Usage
 The repository contains following shell scripts in the `/scripts` folder that run each step of the pipeline individually:
